@@ -1,0 +1,25 @@
+{
+  "name": "TOTY Bolsas",
+  "short_name": "TOTY Bolsas",
+  "description": "Control independiente de tus bolsas y movimientos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#438777",
+  "theme_color": "#438777",
+  "icons": [
+    {
+      "src": "./pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

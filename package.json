@@ -1,0 +1,18 @@
+{
+  "name": "toty-bolsas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide": "^1.91.0"
+  }
+}
