@@ -1145,6 +1145,8 @@ function renderCategories() {
         </p>
 
         <div class="wallet-tabs">
+          <button data-category-wallet="payroll"
+            class="${wallet === 'payroll' ? 'selected' : ''}">Nómina</button>
           <button data-category-wallet="expenses"
             class="${wallet === 'expenses' ? 'selected' : ''}">Gastos</button>
           <button data-category-wallet="personal"
